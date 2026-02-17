@@ -12,7 +12,7 @@ function App() {
 
    useEffect(() => {
      // decryption blob for the card shared with devs goes here
-     const decBlob = {v: 0, seed: 0, obf: []};
+     const decBlob = {"v":1,"seed":232,"obf":[176,182,65,98,116,87,42,53,8,216,235,196,237,140,177,183,151,98,127,24,122,5,46,91,202,198,232,196,137,151,147,129,127,122,110,78,52,100,61,5,254,226,202,144,154,210,140,113,121,122]};
 
      // Handle dome card events
      const eventHandler: CardEventHandler = {
